@@ -1,3 +1,8 @@
+1. Presentación de la materia
+2. Rubrica
+3. Dinámica de clase
+
+
 Base 10: 0-9   Base 2: 0-1
 
 10 / 2
