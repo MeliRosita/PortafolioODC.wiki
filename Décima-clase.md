@@ -1,0 +1,1 @@
+No tuvimos clase porque el profe se enfermó. 
