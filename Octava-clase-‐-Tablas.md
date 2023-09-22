@@ -1,0 +1,1 @@
+Realizamos más ejercicios con las tablas y sus diagramas.
