@@ -1,0 +1,1 @@
+Desarrollamos un ejercicio que dejó en la clase anterior en el simulador de los protoboards siguiendo su diagrama, se aplicaron las compuertas de cada operador lógico, como se deben de realizar correctamente y como hacerlos funcionar(haciendo eso siguiendo la tabla que realizamos previamente).
