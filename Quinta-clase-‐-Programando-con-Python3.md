@@ -41,7 +41,7 @@ La lógica proposicional tiene como uno de sus objetivos estudiar las proposicio
 * Conjunción y Disyunción
 * Condicional y Bicondicional
 
-![](https://images.app.goo.gl/ApPzcx4v73yhhQFj9)
+![image](https://images.app.goo.gl/ApPzcx4v73yhhQFj9)
 
 4. Circuitos integrados
 Un circuito integrado (CI) es un cristal semiconductor de silicio, llamado pastilla, que contiene componentes eléctricos tales como transistores, diodos, resistencias y capacitores, los diversos componentes están interconectados dentro de la pastilla para formar un circuito electrónico.
@@ -49,7 +49,7 @@ Un circuito integrado (CI) es un cristal semiconductor de silicio, llamado pasti
 Los circuitos integrados para su trabajo necesitan estar alimentados con energía eléctrica por lo cual tienen dos patitas en el encapsulado que son destinadas para su alimentación, en (Vcc) se colocará la alimentación positiva y en (GND) se colocará el cable de tierra o común.
 Ubicando la muesca y mirándola de frente se cuentan las patillas en sentido en contra de las manecillas del reloj y empezando por la parte izquierda.
 
-![](https://images.app.goo.gl/24KtHYzAX85TK2TM7)
+![image](https://images.app.goo.gl/24KtHYzAX85TK2TM7)
 
 5. Álgebra booleana
 Es una rama especial del álgebra que se usa principalmente en electrónica digital. La álgebra booleana fue inventada en 1854 por el matemático inglés George Boole.
@@ -60,4 +60,4 @@ Lo más importante para recordar en el álgebra de Boole es que es muy diferente
 6. Leyes e identidades de álgebra booleana
 Al formular expresiones matemáticas para circuitos lógicos es importante tener conocimiento del álgebra booleana, que define las reglas para expresar y simplificar enunciados lógicos binarios. Una barra sobre un símbolo indica la operación booleana NOT, que corresponde a la inversión de una señal.
 
-![](https://images.app.goo.gl/xwftZ6isc6DAEm1WA)
+![image](https://images.app.goo.gl/xwftZ6isc6DAEm1WA)
