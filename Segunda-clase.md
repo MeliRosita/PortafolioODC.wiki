@@ -1,1 +1,0 @@
-Puso una presentación y nos compartió datos curiosos acerca de su experiencia como ingeniero en esta carrera, algunos cursos que hay que podemos presentar para tener mayor experiencia.
