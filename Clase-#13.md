@@ -1,0 +1,2 @@
+En esta clase nos encargamos de formar equipos y elegir un proyecto para el congreso de estudiantes de ingeniería.
+> Mi equipo eligió el proyecto de una mano robótica que imitara los movimientos de un brazo.
